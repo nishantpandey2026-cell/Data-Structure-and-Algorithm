@@ -7,6 +7,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0056-merge-intervals](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0057-insert-interval) |
+| [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0283-move-zeroes/) | Easy |
@@ -197,4 +198,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
