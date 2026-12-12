@@ -16,6 +16,7 @@
 | [0575-distribute-candies](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0575-distribute-candies/) | Easy |
 | [0704-binary-search](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0724-find-pivot-index) |
+| [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
@@ -202,10 +203,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,4 +217,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 <!---LeetCode Topics End-->
