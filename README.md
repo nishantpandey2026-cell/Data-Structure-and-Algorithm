@@ -21,6 +21,7 @@
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -215,6 +216,7 @@
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -227,4 +229,5 @@
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
+| [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 <!---LeetCode Topics End-->
