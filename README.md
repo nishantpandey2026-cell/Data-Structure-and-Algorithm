@@ -26,6 +26,7 @@
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1652-defuse-the-bomb](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2239-find-closest-number-to-zero/) | Easy |
@@ -49,6 +50,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
+| [1652-defuse-the-bomb](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1652-defuse-the-bomb/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
