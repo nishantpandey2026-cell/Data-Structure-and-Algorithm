@@ -27,6 +27,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -60,6 +61,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
