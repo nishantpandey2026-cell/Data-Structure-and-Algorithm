@@ -29,6 +29,7 @@
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1652-defuse-the-bomb/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2239-find-closest-number-to-zero/) | Easy |
@@ -62,6 +63,7 @@
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
