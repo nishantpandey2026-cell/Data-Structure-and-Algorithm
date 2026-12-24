@@ -42,6 +42,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0035-search-insert-position/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0278-first-bad-version/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0704-binary-search](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
@@ -250,4 +251,8 @@
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
