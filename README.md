@@ -44,6 +44,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0278-first-bad-version/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0367-valid-perfect-square](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0367-valid-perfect-square/) | Easy |
 | [0704-binary-search](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -178,6 +179,7 @@
 | [0231-power-of-two](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0342-power-of-four/) | Easy |
+| [0367-valid-perfect-square](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0367-valid-perfect-square/) | Easy |
 | [0509-fibonacci-number](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0509-fibonacci-number/) | Easy |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
