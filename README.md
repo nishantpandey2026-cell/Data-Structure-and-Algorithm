@@ -27,6 +27,7 @@
 | [0904-fruit-into-baskets](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -234,6 +235,7 @@
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
+| [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,11 +244,13 @@
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
+| [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
+| [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,6 +259,7 @@
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
+| [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
