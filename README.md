@@ -235,6 +235,7 @@
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
+| [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
@@ -244,6 +245,7 @@
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
+| [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -270,5 +272,6 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
