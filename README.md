@@ -236,6 +236,7 @@
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,12 +246,14 @@
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,4 +267,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0278-first-bad-version/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
