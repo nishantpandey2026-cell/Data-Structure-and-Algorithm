@@ -233,6 +233,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0210-course-schedule-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
@@ -246,6 +247,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0210-course-schedule-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0733-flood-fill/) | Easy |
@@ -279,6 +281,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0210-course-schedule-ii/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
@@ -296,6 +299,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0210-course-schedule-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
