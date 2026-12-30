@@ -241,6 +241,7 @@
 | [0802-find-eventual-safe-states](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -256,6 +257,7 @@
 | [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1020-number-of-enclaves/) | Medium |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -285,6 +287,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/0841-keys-and-rooms/) | Medium |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/nishantpandey2026-cell/Data-Structure-and-Algorithm/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
